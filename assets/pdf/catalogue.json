@@ -11,12 +11,20 @@
     {
       "title": "Rapport stage Master 2",
       "file": "rapports/Rapport_stage_Master_2.pdf"
+    },
+    {
+      "title": "rapport these",
+      "file": "rapports/rapport_these.pdf"
     }
   ],
   "presentations": [
     {
       "title": "Caviardage Marie Antoinette REXII",
       "file": "presentations/Caviardage_Marie_Antoinette_REXII.pdf"
+    },
+    {
+      "title": "doctorat oral",
+      "file": "presentations/doctorat_oral.pdf"
     },
     {
       "title": "Stage M2 BONNAUD Peter",

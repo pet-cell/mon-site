@@ -66,6 +66,10 @@ export function mountPdfViewer() {
         return;
       }
       select.replaceChildren(...documents.map(entry => new Option(entry.title,entry.file)));
+      if (category === 'presentations') {
+        const oralIndex = documents.findIndex(entry => entry.file === 'presentations/doctorat_oral.pdf');
+        if (oralIndex >= 0) select.selectedIndex = oralIndex;
+      }
       select.disabled = false;
       select.addEventListener('change',openDocument);
       openDocument();
